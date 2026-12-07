@@ -37,3 +37,5 @@ I build production-ready AI systems—from fine-tuning LLMs (`QLoRA`) and hybrid
 
 
 - **CECS530-TokenGenerationLatency:** Bandwidth-focused LLaMA token-generation latency benchmarking on Apple Silicon M4 vs M2 (TTFT, PTL, KV-cache & quantization projections)
+
+
