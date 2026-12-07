@@ -34,3 +34,6 @@ I build production-ready AI systems—from fine-tuning LLMs (`QLoRA`) and hybrid
 - **LedgerLens:** `52` backend + `28/28` local / `22/22` hosted Playwright tests
 - **WildfireWatch:** `32` passing tests + `80` measured jobs
 - **GridPulse:** `360` predictions/method across `15` walk-forward origins
+
+
+- **CECS530-TokenGenerationLatency:** Bandwidth-focused LLaMA token-generation latency benchmarking on Apple Silicon M4 vs M2 (TTFT, PTL, KV-cache & quantization projections)
