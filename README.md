@@ -8,7 +8,7 @@ I build production-ready AI systems—from fine-tuning LLMs (`QLoRA`) and hybrid
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | What It Does | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -19,7 +19,7 @@ I build production-ready AI systems—from fine-tuning LLMs (`QLoRA`) and hybrid
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 - **AI / ML & LLM Systems:** PyTorch, Hugging Face (`PEFT`, `QLoRA`, `SFTTrainer`), LangGraph, MCP, RAG (`pgvector`), scikit-learn, MLflow
 - **Backend & Data:** Python, FastAPI, PostgreSQL / PostGIS, DuckDB, SQLAlchemy, Redis, OpenTelemetry
@@ -28,7 +28,7 @@ I build production-ready AI systems—from fine-tuning LLMs (`QLoRA`) and hybrid
 
 ---
 
-### ✅ Engineering & Verification Highlights
+### Engineering & Verification Highlights
 
 - **CareAudit:** `61` Docker tests + `12/12` Playwright checks
 - **LedgerLens:** `52` backend + `28/28` local / `22/22` hosted Playwright tests
