@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 230" width="980" height="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="980" height="230" rx="12" fill="#0d1117"/>
+  <text x="28" y="34" fill="#f0f6fc" font-size="16" font-weight="700">Applied AI &amp; Backend Systems Portfolio Map</text>
+  <text x="28" y="54" fill="#8b949e" font-size="12">Five end-to-end systems spanning evidence-first AI, forecasting, geospatial pipelines, and C++20 inference infrastructure</text>
+
+  <!-- 1. LedgerLens -->
+  <rect x="28" y="76" width="176" height="126" rx="10" fill="#161b22" stroke="#a371f7" stroke-width="1.8"/>
+  <text x="116" y="102" text-anchor="middle" fill="#a371f7" font-size="13" font-weight="700">LedgerLens</text>
+  <text x="116" y="122" text-anchor="middle" fill="#e6edf3" font-size="11">AI &amp; Evidence</text>
+  <text x="116" y="144" text-anchor="middle" fill="#8b949e" font-size="10">165,967 CFPB records</text>
+  <text x="116" y="160" text-anchor="middle" fill="#8b949e" font-size="10">DuckDB + MCP parity</text>
+  <text x="116" y="176" text-anchor="middle" fill="#8b949e" font-size="10">57/60 Qwen3 8B checks</text>
+
+  <!-- 2. CareAudit -->
+  <rect x="216" y="76" width="176" height="126" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="1.8"/>
+  <text x="304" y="102" text-anchor="middle" fill="#3fb950" font-size="13" font-weight="700">CareAudit</text>
+  <text x="304" y="122" text-anchor="middle" fill="#e6edf3" font-size="11">Privacy-Aware AI</text>
+  <text x="304" y="144" text-anchor="middle" fill="#8b949e" font-size="10">Pre-LLM PII redaction</text>
+  <text x="304" y="160" text-anchor="middle" fill="#8b949e" font-size="10">QLoRA 0.0 → 1.0 F1</text>
+  <text x="304" y="176" text-anchor="middle" fill="#8b949e" font-size="10">3.36x p50 speedup</text>
+
+  <!-- 3. GridPulse -->
+  <rect x="404" y="76" width="176" height="126" rx="10" fill="#161b22" stroke="#d29922" stroke-width="1.8"/>
+  <text x="492" y="102" text-anchor="middle" fill="#d29922" font-size="13" font-weight="700">GridPulse</text>
+  <text x="492" y="122" text-anchor="middle" fill="#e6edf3" font-size="11">ML Forecasting</text>
+  <text x="492" y="144" text-anchor="middle" fill="#8b949e" font-size="10">EIA-930 CISO demand</text>
+  <text x="492" y="160" text-anchor="middle" fill="#8b949e" font-size="10">15 walk-forward origins</text>
+  <text x="492" y="176" text-anchor="middle" fill="#8b949e" font-size="10">57.9% lower MAE vs persist.</text>
+
+  <!-- 4. WildfireWatch -->
+  <rect x="592" y="76" width="176" height="126" rx="10" fill="#161b22" stroke="#f78166" stroke-width="1.8"/>
+  <text x="680" y="102" text-anchor="middle" fill="#f78166" font-size="13" font-weight="700">WildfireWatch</text>
+  <text x="680" y="122" text-anchor="middle" fill="#e6edf3" font-size="11">Geospatial Systems</text>
+  <text x="680" y="144" text-anchor="middle" fill="#8b949e" font-size="10">PostGIS &lt;1,000 m clusters</text>
+  <text x="680" y="160" text-anchor="middle" fill="#8b949e" font-size="10">100k rows: 1845 → 3.6 ms</text>
+  <text x="680" y="176" text-anchor="middle" fill="#8b949e" font-size="10">SKIP LOCKED + DLQ</text>
+
+  <!-- 5. InferGate -->
+  <rect x="780" y="76" width="176" height="126" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="1.8"/>
+  <text x="868" y="102" text-anchor="middle" fill="#58a6ff" font-size="13" font-weight="700">InferGate</text>
+  <text x="868" y="122" text-anchor="middle" fill="#e6edf3" font-size="11">Inference Systems</text>
+  <text x="868" y="144" text-anchor="middle" fill="#8b949e" font-size="10">C++20 bounded gateway</text>
+  <text x="868" y="160" text-anchor="middle" fill="#8b949e" font-size="10">8,191.6 RPS @ 500 VUs</text>
+  <text x="868" y="176" text-anchor="middle" fill="#8b949e" font-size="10">OTel + SQS + Postgres</text>
+</svg>
