@@ -10,7 +10,7 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
 ### Portfolio Map
 
 <p align="center">
-  <img src="assets/portfolio-map.svg" alt="Vinay Krishna Applied AI and Backend Systems Portfolio Map" width="100%" />
+  <img src="https://raw.githubusercontent.com/Vinayk393/Vinayk393/main/assets/portfolio-map.svg" alt="Vinay Krishna Applied AI and Backend Systems Portfolio Map" width="100%" />
 </p>
 
 ---
@@ -49,7 +49,7 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Vinayk393/gridpulse">
-        <img src="https://raw.githubusercontent.com/Vinayk393/gridpulse/main/outputs/gridpulse-1440.png" alt="GridPulse Dashboard" width="100%" />
+        <img src="https://raw.githubusercontent.com/Vinayk393/gridpulse/main/outputs/gridpulse-1440.jpg" alt="GridPulse Dashboard" width="100%" />
       </a>
       <br />
       <strong>3. <a href="https://github.com/Vinayk393/gridpulse">GridPulse</a></strong> — <em>ML Forecasting</em>
@@ -74,26 +74,45 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
       <a href="https://wildfirewatch-web-preview.vercel.app/">Live Demo</a> · <a href="https://github.com/Vinayk393/wildfirewatch">Repo</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Vinayk393/roadwatch-cuda">
+        <img src="https://raw.githubusercontent.com/Vinayk393/roadwatch-cuda/main/web/public/examples/example_01_prediction.jpg" alt="RoadWatch RDD2022 road damage detection example" width="100%" />
+      </a>
+      <br />
+      <strong>5. <a href="https://github.com/Vinayk393/roadwatch-cuda">RoadWatch CUDA</a></strong> — <em>Road Damage Detection</em>
+      <br />
+      RDD2022 prototype with a held-out test report and a measured Tesla T4 preprocessing comparison. Current detector results are preliminary; CUDA timings cover preprocessing only.
+      <br />
+      <code>PyTorch · CUDA · Kaggle · React · Vite</code>
+      <br />
+      <a href="https://roadwatch-cuda.vercel.app/">Live Demo</a> · <a href="https://github.com/Vinayk393/roadwatch-cuda">Repo</a>
+    </td>
+    <td width="50%" valign="top">
+      <br />
+      <strong>6. <a href="https://github.com/Vinayk393/infergate">InferGate</a></strong> — <em>C++20 Inference Systems</em>
+      <br />
+      Bounded MPMC gateway (<code>8,191.6 RPS</code>, <code>346.91 ms</code> p99, <code>0</code> timeouts at 500 VUs vs. <code>2,715.24 ms</code> p99 &amp; <code>1,314</code> timeouts on FastAPI against a 15 ms mock upstream), SQS/Postgres async worker, OpenTelemetry/Jaeger, Helm, and cost-safe AWS Terraform.
+    </td>
+  </tr>
 </table>
-
-> **5. [InferGate](https://github.com/Vinayk393/infergate)** — *C++20 Inference Systems*: Bounded MPMC gateway (`8,191.6 RPS`, `346.91 ms` p99, `0` timeouts at 500 VUs vs. `2,715.24 ms` p99 & `1,314` timeouts on FastAPI against a 15 ms mock upstream), SQS/Postgres async worker, OpenTelemetry/Jaeger, Helm, and cost-safe AWS Terraform.
 
 ---
 
 ### Tech Stack
 
-- **AI / ML & LLM Systems:** PyTorch, Hugging Face (`PEFT`, `QLoRA`, `SFTTrainer`), LangGraph, MCP, RAG (`pgvector`), scikit-learn, MLflow
-- **Systems & Backend:** C++20 (`CMake`, `GoogleTest`, `ASan`/`TSan`), Python, FastAPI, PostgreSQL / PostGIS, DuckDB, SQS, Redis, OpenTelemetry
-- **Frontend & Testing:** TypeScript, Next.js, React, Apache ECharts, Playwright, `k6`, Locust
-- **Infra & DevOps:** Docker, Kubernetes (`kind` / Helm), Terraform, GitHub Actions, Vercel
+- **AI / ML & LLM Systems:** PyTorch, Hugging Face (<code>PEFT</code>, <code>QLoRA</code>, <code>SFTTrainer</code>), LangGraph, MCP, RAG (<code>pgvector</code>), scikit-learn, MLflow
+- **Systems & Backend:** C++20 (<code>CMake</code>, <code>GoogleTest</code>, <code>ASan</code>/<code>TSan</code>), Python, FastAPI, PostgreSQL / PostGIS, DuckDB, SQS, Redis, OpenTelemetry
+- **Frontend & Testing:** TypeScript, Next.js, React, Apache ECharts, Playwright, <code>k6</code>, Locust
+- **Infra & DevOps:** Docker, Kubernetes (<code>kind</code> / Helm), Terraform, GitHub Actions, Vercel
 
 ---
 
 ### Verification Highlights
 
-- **LedgerLens:** [`52` backend + `28/28` local / `22/22` hosted Playwright tests](https://github.com/Vinayk393/ledgerlens#verification)
-- **CareAudit:** [`71` Python tests + `138` synthetic eval cases + Kaggle T4 QLoRA benchmark](https://github.com/Vinayk393/CareAudit#verified-project-signals)
-- **GridPulse:** [`360` predictions/method across `15` walk-forward origins + JSON/Playwright CI](https://github.com/Vinayk393/gridpulse#walk-forward-backtest--interval-coverage)
-- **WildfireWatch:** [`6` Testcontainers PostGIS checks + `507 jobs/s` Locust load test](https://github.com/Vinayk393/wildfirewatch#clustering-comparison--postgis-indexing)
-- **InferGate:** [`7/7` C++20 ASan/TSan tests + `3/3` Postgres/LocalStack tests + `3` failure drills](https://github.com/Vinayk393/infergate#operational-evidence)
-- **CECS530-TokenGenerationLatency:** [Apple Silicon M4 vs. M2 LLaMA memory-bandwidth & TTFT/PTL benchmarking](https://github.com/Vinayk393/CECS530-TokenGenerationLatency)
+- **LedgerLens:** [<code>52</code> backend + <code>28/28</code> local / <code>22/22</code> hosted Playwright tests](https://github.com/Vinayk393/ledgerlens#verification)
+- **CareAudit:** [<code>71</code> Python tests + <code>138</code> synthetic eval cases + Kaggle T4 QLoRA benchmark](https://github.com/Vinayk393/CareAudit#verified-project-signals)
+- **GridPulse:** [<code>360</code> predictions/method across <code>15</code> walk-forward origins + JSON/Playwright CI](https://github.com/Vinayk393/gridpulse#walk-forward-backtest--interval-coverage)
+- **WildfireWatch:** [<code>6</code> Testcontainers PostGIS checks + <code>507 jobs/s</code> Locust load test](https://github.com/Vinayk393/wildfirewatch#clustering-comparison--postgis-indexing)
+- **InferGate:** [<code>7/7</code> C++20 ASan/TSan tests + <code>3/3</code> Postgres/LocalStack tests + <code>3</code> failure drills](https://github.com/Vinayk393/infergate#operational-evidence)
+- **CECS530-TokenGenerationLatency:** [Apple Silicon M4 vs. M2 LLaMA memory-bandwidth &amp; TTFT/PTL benchmarking](https://github.com/Vinayk393/CECS530-TokenGenerationLatency)
