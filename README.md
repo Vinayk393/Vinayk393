@@ -3,7 +3,7 @@
 **MS Computer Science @ CSULB** · Targeting **New Grad AI / ML & Backend Systems** roles  
 I build evidence-first AI applications, reproducible ML forecasting pipelines, and high-throughput backend inference systems.
 
-[LinkedIn](https://www.linkedin.com/in/vinay-krishna-9139953a2/) · [GitHub](https://github.com/Vinayk393)
+[LinkedIn](https://www.linkedin.com/in/vinay-krishna-ai/) · [GitHub](https://github.com/Vinayk393)
 
 ---
 
