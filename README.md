@@ -90,7 +90,7 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Vinayk393/infergate">
-        <img src="https://raw.githubusercontent.com/Vinayk393/infergate/main/docs/assets/hero-banner.png" alt="InferGate C++20 Inference Gateway & Async Job Platform" width="400" />
+        <img src="https://raw.githubusercontent.com/Vinayk393/infergate/main/docs/assets/benchmark-chart.png" alt="InferGate k6 benchmark: gateway-cpp vs baseline-py throughput and p99 latency" width="400" />
       </a>
       <br />
       <strong>6. <a href="https://github.com/Vinayk393/infergate">InferGate</a></strong> — <em>C++20 Inference Systems</em>
@@ -124,10 +124,11 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
 
 ### Tech Stack
 
-- **AI / ML & LLM Systems:** PyTorch, Hugging Face (<code>PEFT</code>, <code>QLoRA</code>, <code>SFTTrainer</code>), LangGraph, MCP, RAG (<code>pgvector</code>), scikit-learn, MLflow
-- **Systems & Backend:** Java 21 (<code>Spring Boot</code>, <code>Spring Security</code>, <code>Flyway</code>), C++20 (<code>CMake</code>, <code>GoogleTest</code>, <code>ASan</code>/<code>TSan</code>), Python, FastAPI, PostgreSQL / PostGIS, DuckDB, SQS, Redis, OpenTelemetry
-- **Frontend & Testing:** TypeScript, Next.js, React, Apache ECharts, Playwright, <code>k6</code>, Locust
-- **Infra & DevOps:** Docker, Kubernetes (<code>kind</code> / Helm), Terraform, GitHub Actions, Vercel
+- **AI / ML & LLM Systems:** PyTorch, CUDA, Hugging Face (<code>PEFT</code>, <code>QLoRA</code>, <code>SFTTrainer</code>), LangGraph, MCP, RAG (<code>pgvector</code>), scikit-learn, MLflow
+- **Systems & Backend:** Java 21 (<code>Spring Boot</code>, <code>Spring Security</code>, <code>Flyway</code>, <code>Maven</code>), C++20 (<code>CMake</code>, <code>GoogleTest</code>, <code>ASan</code>/<code>TSan</code>), Python, FastAPI, PostgreSQL / PostGIS, DuckDB, Alembic, SQS, Redis, LocalStack
+- **Frontend & Data Viz:** TypeScript, Next.js, React, Vite, Tailwind CSS, Apache ECharts
+- **Observability & Testing:** OpenTelemetry, Jaeger, Prometheus, Grafana, Testcontainers, JUnit 5, Playwright, <code>k6</code>, Locust
+- **Infra & Deployment:** Docker, Kubernetes (<code>kind</code> / Helm), Terraform, AWS, Railway, Vercel, GitHub Actions
 
 ---
 
