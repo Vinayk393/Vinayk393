@@ -107,7 +107,7 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
       <br />
       <code>Java 21 · Spring Boot · Spring Security · PostgreSQL · Flyway · Next.js · TypeScript · Testcontainers · Playwright</code>
       <br />
-      <a href="https://github.com/Vinayk393/toolcrib">Repo</a> · <a href="https://github.com/Vinayk393/toolcrib/blob/main/docs/vercel-deployment.md">Deployment setup</a>
+      <a href="https://toolcrib-gilt.vercel.app/">Live Demo</a> · <a href="https://github.com/Vinayk393/toolcrib">Repo</a>
     </td>
   </tr>
 </table>
