@@ -95,6 +95,21 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
       Bounded MPMC gateway (<code>8,191.6 RPS</code>, <code>346.91 ms</code> p99, <code>0</code> timeouts at 500 VUs vs. <code>2,715.24 ms</code> p99 &amp; <code>1,314</code> timeouts on FastAPI against a 15 ms mock upstream), SQS/Postgres async worker, OpenTelemetry/Jaeger, Helm, and cost-safe AWS Terraform.
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Vinayk393/toolcrib">
+        <img src="https://raw.githubusercontent.com/Vinayk393/toolcrib/main/frontend/public/toolcrib-cover.png" alt="Toolcrib equipment scheduling product illustration" width="100%" />
+      </a>
+      <br />
+      <strong>7. <a href="https://github.com/Vinayk393/toolcrib">Toolcrib</a></strong> — <em>Java Full-Stack Systems</em>
+      <br />
+      Lab equipment reservations and checkout tracking with a public schedule, visual time-slot picker, member/organizer workflows, and maintenance conflict recovery. Transactional row locks, PostgreSQL exclusion constraints, and a single-checkout index protect booking and handoff consistency.
+      <br />
+      <code>Java 21 · Spring Boot · Spring Security · PostgreSQL · Flyway · Next.js · TypeScript · Testcontainers · Playwright</code>
+      <br />
+      <a href="https://github.com/Vinayk393/toolcrib">Repo</a> · <a href="https://github.com/Vinayk393/toolcrib/blob/main/docs/vercel-deployment.md">Deployment setup</a>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -102,7 +117,7 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
 ### Tech Stack
 
 - **AI / ML & LLM Systems:** PyTorch, Hugging Face (<code>PEFT</code>, <code>QLoRA</code>, <code>SFTTrainer</code>), LangGraph, MCP, RAG (<code>pgvector</code>), scikit-learn, MLflow
-- **Systems & Backend:** C++20 (<code>CMake</code>, <code>GoogleTest</code>, <code>ASan</code>/<code>TSan</code>), Python, FastAPI, PostgreSQL / PostGIS, DuckDB, SQS, Redis, OpenTelemetry
+- **Systems & Backend:** Java 21 (<code>Spring Boot</code>, <code>Spring Security</code>, <code>Flyway</code>), C++20 (<code>CMake</code>, <code>GoogleTest</code>, <code>ASan</code>/<code>TSan</code>), Python, FastAPI, PostgreSQL / PostGIS, DuckDB, SQS, Redis, OpenTelemetry
 - **Frontend & Testing:** TypeScript, Next.js, React, Apache ECharts, Playwright, <code>k6</code>, Locust
 - **Infra & DevOps:** Docker, Kubernetes (<code>kind</code> / Helm), Terraform, GitHub Actions, Vercel
 
