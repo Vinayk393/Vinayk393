@@ -21,7 +21,7 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Vinayk393/ledgerlens">
-        <img src="https://raw.githubusercontent.com/Vinayk393/ledgerlens/main/outputs/explore-revised-1440.png" alt="LedgerLens Data Explorer" width="100%" />
+        <img src="https://raw.githubusercontent.com/Vinayk393/ledgerlens/main/outputs/explore-revised-1440.png" alt="LedgerLens Data Explorer" width="400" />
       </a>
       <br />
       <strong>1. <a href="https://github.com/Vinayk393/ledgerlens">LedgerLens</a></strong> — <em>AI &amp; Evidence</em>
@@ -34,7 +34,7 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Vinayk393/CareAudit">
-        <img src="https://raw.githubusercontent.com/Vinayk393/CareAudit/main/docs/assets/care-audit-demo.gif" alt="CareAudit Walkthrough" width="100%" />
+        <img src="https://raw.githubusercontent.com/Vinayk393/CareAudit/main/docs/assets/care-audit-demo.gif" alt="CareAudit Walkthrough" width="400" />
       </a>
       <br />
       <strong>2. <a href="https://github.com/Vinayk393/CareAudit">CareAudit</a></strong> — <em>Privacy-Aware AI</em>
@@ -49,7 +49,7 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Vinayk393/gridpulse">
-        <img src="https://raw.githubusercontent.com/Vinayk393/gridpulse/main/outputs/gridpulse-1440.jpg" alt="GridPulse Dashboard" width="100%" />
+        <img src="https://raw.githubusercontent.com/Vinayk393/gridpulse/main/outputs/gridpulse-1440.jpg" alt="GridPulse Dashboard" width="400" />
       </a>
       <br />
       <strong>3. <a href="https://github.com/Vinayk393/gridpulse">GridPulse</a></strong> — <em>ML Forecasting</em>
@@ -62,7 +62,7 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Vinayk393/wildfirewatch">
-        <img src="https://raw.githubusercontent.com/Vinayk393/wildfirewatch/main/docs/wildfirewatch-saved-run-demo.gif" alt="WildfireWatch Map Demo" width="100%" />
+        <img src="https://raw.githubusercontent.com/Vinayk393/wildfirewatch/main/docs/wildfirewatch-saved-run-demo.gif" alt="WildfireWatch Map Demo" width="400" />
       </a>
       <br />
       <strong>4. <a href="https://github.com/Vinayk393/wildfirewatch">WildfireWatch</a></strong> — <em>Geospatial Systems</em>
@@ -77,7 +77,7 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Vinayk393/roadwatch-cuda">
-        <img src="https://raw.githubusercontent.com/Vinayk393/roadwatch-cuda/main/web/public/examples/example_01_prediction.jpg" alt="RoadWatch RDD2022 road damage detection example" width="100%" />
+        <img src="https://raw.githubusercontent.com/Vinayk393/roadwatch-cuda/main/web/public/examples/example_01_prediction.jpg" alt="RoadWatch RDD2022 road damage detection example" width="400" />
       </a>
       <br />
       <strong>5. <a href="https://github.com/Vinayk393/roadwatch-cuda">RoadWatch CUDA</a></strong> — <em>Road Damage Detection</em>
@@ -89,16 +89,23 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
       <a href="https://roadwatch-cuda.vercel.app/">Live Demo</a> · <a href="https://github.com/Vinayk393/roadwatch-cuda">Repo</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Vinayk393/infergate">
+        <img src="https://raw.githubusercontent.com/Vinayk393/infergate/main/docs/assets/hero-banner.png" alt="InferGate C++20 Inference Gateway & Async Job Platform" width="400" />
+      </a>
       <br />
       <strong>6. <a href="https://github.com/Vinayk393/infergate">InferGate</a></strong> — <em>C++20 Inference Systems</em>
       <br />
       Bounded MPMC gateway (<code>8,191.6 RPS</code>, <code>346.91 ms</code> p99, <code>0</code> timeouts at 500 VUs vs. <code>2,715.24 ms</code> p99 &amp; <code>1,314</code> timeouts on FastAPI against a 15 ms mock upstream), SQS/Postgres async worker, OpenTelemetry/Jaeger, Helm, and cost-safe AWS Terraform.
+      <br />
+      <code>C++20 · FastAPI · PostgreSQL · SQS · OpenTelemetry · Jaeger · Helm · Terraform</code>
+      <br />
+      <a href="https://github.com/Vinayk393/infergate">Repo</a>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Vinayk393/toolcrib">
-        <img src="https://raw.githubusercontent.com/Vinayk393/toolcrib/main/frontend/public/toolcrib-cover.png" alt="Toolcrib equipment scheduling product illustration" width="100%" />
+        <img src="https://raw.githubusercontent.com/Vinayk393/toolcrib/main/frontend/public/toolcrib-cover.png" alt="Toolcrib equipment scheduling product illustration" width="400" />
       </a>
       <br />
       <strong>7. <a href="https://github.com/Vinayk393/toolcrib">Toolcrib</a></strong> — <em>Java Full-Stack Systems</em>
@@ -109,6 +116,7 @@ I build evidence-first AI applications, reproducible ML forecasting pipelines, a
       <br />
       <a href="https://toolcrib-gilt.vercel.app/">Live Demo</a> · <a href="https://github.com/Vinayk393/toolcrib">Repo</a>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
